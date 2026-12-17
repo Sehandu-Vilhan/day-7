@@ -139,8 +139,6 @@ function clickMe_H() {
 
 
 
-globalThist
-t
 
 
 
