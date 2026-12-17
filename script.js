@@ -143,8 +143,6 @@ function clickMe_H() {
 
 
 
-getComputedStylegr
-
 removeEventListenerr
 
 
