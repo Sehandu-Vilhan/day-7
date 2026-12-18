@@ -134,7 +134,4 @@ function clickMe_H() {
 }
 
 
-WebGLRenderingContextgt
-g
-t
-
+W
