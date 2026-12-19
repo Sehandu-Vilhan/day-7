@@ -142,9 +142,4 @@ function clickMe_H() {
 
 
 
-getComputedStylet
-globalThisgt
-getComputedStyleg
-tg
-
 tggt
