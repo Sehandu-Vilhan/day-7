@@ -134,6 +134,5 @@ function clickMe_H() {
 }
 
 
-getComputedStyleg
-
+get
 getComput
