@@ -149,11 +149,6 @@ function clickMe_H() {
 
 
 
-TouchList
-eg
-
-
-
 
 
 
