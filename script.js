@@ -140,11 +140,6 @@ function clickMe_H() {
 
 
 
-tg
-thisgt
-g
-tg
-
 
 
 
