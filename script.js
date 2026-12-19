@@ -142,3 +142,19 @@ function clickMe_H() {
 
 
 
+
+
+
+
+
+
+getComputedStylegt
+globalThisg
+TouchList
+eg
+
+
+
+
+
+
