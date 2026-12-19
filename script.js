@@ -133,6 +133,3 @@ function clickMe_H() {
     
 }
 
-
-get
-getComput
