@@ -142,7 +142,5 @@ function clickMe_H() {
 
 
 
-
-getComputedStyleg
 g
 g
