@@ -141,17 +141,6 @@ function clickMe_H() {
 
 
 
-g
-
-g
-gt
-gt
-t
-gt
-
-
-
-
 
 
 
